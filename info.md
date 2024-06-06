@@ -1,1 +1,0 @@
-Vehicle usage in Gazebo via ROS2.

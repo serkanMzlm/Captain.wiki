@@ -10,7 +10,7 @@ This repository contains software written for ground vehicle control. The softwa
 ### Project
 **Gazebo Garden:** Simulation settings can be modified by assigning the topic name lidar for the lidar window to display Lidar data. If it is desired to hide areas where detection is not performed, unchecking the show non-hitting rays option is recommended
 
-![Gazebo](./Documentation/images/gz_sim.png)
+![gazebo](https://github.com/serkanMzlm/Vehicle-Control-Sotfware/blob/main/Documentation/images/gz_sim.png)
 
 ---
 
@@ -20,13 +20,13 @@ This repository contains software written for ground vehicle control. The softwa
 - The **GREEN** arrow represents the angular velocity.
 - The **BLUE** arrow represents the result vector.
 
-![rviz](./Documentation/images/rviz2.png)
+![rviz](https://github.com/serkanMzlm/Vehicle-Control-Sotfware/blob/main/Documentation/images/rviz2.png)
 
 ---
 
 **RQT:** Using rqt, we can observe the relationships between packets
 
-![rviz](./Documentation/images/rosgraph.png)
+![rviz](https://github.com/serkanMzlm/Vehicle-Control-Sotfware/blob/main/Documentation/images/rosgraph.png)
 
 ---
 

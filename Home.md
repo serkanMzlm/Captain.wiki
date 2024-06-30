@@ -1,4 +1,4 @@
-Welcome to the Secure-Drive-Vehicle wiki!
+Welcome to the **Vehicle Control Software** wiki!
 This repository contains software written for ground vehicle control. The software is prepared for use both in the Gazebo simulation environment and in a real vehicle. In general, ROS2 Humble is used for communication between packages and with the simulation environment.
 
 ### Features:
@@ -8,6 +8,8 @@ This repository contains software written for ground vehicle control. The softwa
 - Future Developments: More complex software, such as artificial intelligence and image processing, will be added in future stages.
 
 ### System Requirements
+**Note:** The code is based on the specifications of the computer on which it was written. With minor adjustments, it should work without issues on different versions as well.
+
 - OS: [Ubuntu 22.04 Jammy Jellyfish](https://releases.ubuntu.com/jammy/)
 - Simulation Program: [Gazebo Garden](https://gazebosim.org/docs/garden/getstarted)
 - ROS2: [Humble Hawksbill](https://docs.ros.org/en/humble/index.html)

@@ -1,5 +1,11 @@
 Welcome to the Secure-Drive-Vehicle wiki!
-- Vehicle usage in Gazebo via ROS2.
+This repository contains software written for ground vehicle control. The software is prepared for use both in the Gazebo simulation environment and in a real vehicle. In general, ROS2 Humble is used for communication between packages and with the simulation environment.
+
+### Features:
+- Gazebo Simulation Environment: The software is designed to run in the Gazebo simulation environment.
+- Real Vehicle Support: The software is optimized for use in a real ground vehicle.
+- Obstacle Avoidance: The vehicle adjusts its progress according to objects and performs obstacle avoidance.
+- Future Developments: More complex software, such as artificial intelligence and image processing, will be added in future stages.
 
 ### System Requirements
 - OS: [Ubuntu 22.04 Jammy Jellyfish](https://releases.ubuntu.com/jammy/)

@@ -1,6 +1,4 @@
-Welcome to the **Vehicle Control Software** wiki!
-This repository contains software written for ground vehicle control. The software is prepared for use both in the Gazebo simulation environment and in a real vehicle. In general, ROS2 Humble is used for communication between packages and with the simulation environment.
-
+Welcome to the **Vehicle Control Software** wiki!This repository contains software written for ground vehicle control. The software is prepared for use both in the Gazebo simulation environment and in a real vehicle. In general, ROS2 Humble is used for communication between packages and with the simulation environment.
 
 ### Features:
 - Gazebo Simulation Environment: The software is designed to run in the Gazebo simulation environment.

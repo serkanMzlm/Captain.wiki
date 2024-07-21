@@ -1,40 +1,17 @@
-Welcome to the **Vehicle Control Software** wiki!This repository contains software written for ground vehicle control. The software is prepared for use both in the Gazebo simulation environment and in a real vehicle. In general, ROS2 Humble is used for communication between packages and with the simulation environment.
+This repository contains software written for ground vehicle control. The software is designed to be used both in the Gazebo Garden simulation environment and on a real vehicle. The vehicle attempts to avoid obstacles using mounted distance sensors (Lidar). To make the system more realistic, noise has been added to the sensors in the simulation environment. Future versions will include additions for artificial intelligence (AI) and image processing **For the most recent and detailed information, please refer to the [wiki](https://github.com/serkanMzlm/Vehicle-Control-Sotfware/wiki) page.**
 
-### Features:
-- Gazebo Simulation Environment: The software is designed to run in the Gazebo simulation environment.
-- Real Vehicle Support: The software is optimized for use in a real ground vehicle.
-- Obstacle Avoidance: The vehicle adjusts its progress according to objects and performs obstacle avoidance.
-- Future Developments: More complex software, such as artificial intelligence and image processing, will be added in future stages.
-
-### Project
-**Gazebo Garden:** Simulation settings can be modified by assigning the topic name lidar for the lidar window to display Lidar data. If it is desired to hide areas where detection is not performed, unchecking the show non-hitting rays option is recommended
-
-![gazebo](https://github.com/serkanMzlm/Vehicle-Control-Sotfware/blob/main/Documentation/images/gz_sim.png)
-
----
-
-**Rviz2:** The Lidar sensor data is visualized in conjunction with the camera at the front of the vehicle, as well as the data from the joystick and the error information from obstacle avoidance.
-
-- The **RED** arrow represents the linear velocity.
-- The **GREEN** arrow represents the angular velocity.
-- The **BLUE** arrow represents the result vector.
-
-![rviz](https://github.com/serkanMzlm/Vehicle-Control-Sotfware/blob/main/Documentation/images/rviz2.png)
-
----
-
-**RQT:** Using rqt, we can observe the relationships between packets
-
-![rviz](https://github.com/serkanMzlm/Vehicle-Control-Sotfware/blob/main/Documentation/images/rosgraph.png)
-
----
+https://github.com/user-attachments/assets/59023c52-a4bc-4c01-aa8e-c8ea53fad5f9
 
 ### System Requirements
-**Note:** The code is based on the specifications of the computer on which it was written. With minor adjustments, it should work without issues on different versions as well. As an example, for those using ROS2 Foxy, the subscription functions need to be adjusted. In Foxy, subscription functions should be written as `function_type function_name(const data_type::SharedPtr msg)`. This requirement does not exist in Humble.
-
-- OS: [Ubuntu 22.04 Jammy Jellyfish](https://releases.ubuntu.com/jammy/)
-- Simulation Program: [Gazebo Garden](https://gazebosim.org/docs/garden/getstarted)
-- ROS2: [Humble Hawksbill](https://docs.ros.org/en/humble/index.html)
+The code is based on the specifications of the computer on which it was written. With minor adjustments, it should work without issues on different versions as well. As an example, for those using ROS2 Foxy, the subscription functions need to be adjusted. In Foxy, subscription functions should be written as `function_type function_name(const data_type::SharedPtr msg)`. This requirement does not exist in Humble.
+- **OS:** [Ubuntu 22.04 (Jammy Jellyfish)](https://releases.ubuntu.com/jammy/)
+- **ROS2:** [ROS2 Humble](https://docs.ros.org/en/humble/index.html)
+    - It is used for communication between packages.
+    - Tools like RViz are used to analyze the data.
+    - It is used to add models to the Gazebo environment.
+- **Simulation Program:** [Gazebo Garden](https://gazebosim.org/docs/garden/install/)
+    - It has been used for software testing
+    - Different models and worlds have been added.
 
 ### Install
 - Set the directory where the project will be downloaded (for example, the home directory is used in this example).
@@ -127,7 +104,7 @@ a   s   d
     - The RemoteXY application is downloaded to the phone, and to connect to the access point broadcasted by ESP8266, you connect to `joy` in the Wi-Fi section. The password is `135798642`.
     - Arduino Code [nodemcu_esp8266.ino](https://github.com/serkanMzlm/Vehicle-Control-Sotfware/blob/main/Tools/arduino/nodemcu_esp8266/nodemcu_esp8266.ino)
 
-![remote_xy](./Documentation/images/remotexy.png)
+![remotexy](https://github.com/user-attachments/assets/29a6654e-0424-47bd-80db-8beaa7ec1d34)
 
 - Instead of running each code individually, the launch file is executed.
 ```bash
@@ -137,6 +114,3 @@ ros2 launch vehicle_control_software drive_launch.py
 ```bash
 ros2 run commander commander_node  --ros-args --params-file /home/${USER}/Vehicle-Control-Sotfware/src/modules/vehicle_control_software/config/params.yml
 ```
-
-## NOTE
-- The project is not finished yet, so keep your repository up to date.

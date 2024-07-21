@@ -114,3 +114,23 @@ ros2 launch vehicle_control_software drive_launch.py
 ```bash
 ros2 run commander commander_node  --ros-args --params-file /home/${USER}/Vehicle-Control-Sotfware/src/modules/vehicle_control_software/config/params.yml
 ```
+
+### Features:
+- Obstacle avoidance using a Lidar sensor.
+- Adding models to the Gazebo environment using C++.
+- Accessing and using packages located in different places.
+- Recording camera data and camera calibration
+- URDF files for RViz
+- For vehicle control, RemoteXY (esp8266 NODEMCU), joystick, and keyboard can be used.
+
+### Features to be Added:
+- **Position Keeping:** The IMU sensor mounted on it will ensure that the vehicle remains continuously aware of its position during movement. Additionally, in the event of external disturbances, such as impacts, it will attempt to return to its previous position if its direction changes.
+- **Sensor filtering and fusion:** Reducing noise in the sensors and using sensor fusion (EKF) to obtain more accurate results.
+- **Control Methods:** One of the control methods such as PID, LQR, or MPC will be added.
+- **Configure:** A menuconfig file will be added to facilitate the selection of packages.
+- **Parallel Processing:** Threads will be used for parallel operations
+- **Path Planning**
+- **Motion Planning**
+- **Mapping**
+- **OpenCV:** Object detection, filtering noise in camera data, and applying masking to camera images
+- **AI**

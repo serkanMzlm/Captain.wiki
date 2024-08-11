@@ -17,6 +17,27 @@ git clone git@github.com:serkanMzlm/Vehicle-Control-Sotfware.git --recursive
 ## Compile
 - To ensure the project functions correctly, the packages within src/drivers need to be compiled and included in the system.
 - To enable Gazebo Garden to find the models correctly, the project model path should be added to the `GZ_SIM_RESOURCE_PATH` environment variable. In Gazebo, any change made to the world environment directly affects the system; there is no need to rebuild anything.
+- The purpose of the code specified in the [drive_launch.py](https://github.com/serkanMzlm/Vehicle-Control-Sotfware/blob/main/src/modules/vehicle_control_software/launch/drive_launch.py#L16) file is to parse the data in GZ_SIM_RESOURCE_PATH to determine the environment in which the simulation will run and to locate the models. Therefore, ensure that 'GZ_SIM_RESOURCE_PATH' is correctly assigned.
+```python
+if gz_sim_resource_path:
+    paths = gz_sim_resource_path.split(":")
+    desired_path = None
+
+    for path in paths:
+        if "Vehicle-Control-Sotfware" in path:
+            desired_path = path
+            break
+    
+    if desired_path:
+        directory = desired_path.split("/")
+        sim_world_path = "/".join(directory[:-1])
+        sim_world_file = simulation_world_path = Path(sim_world_path, "worlds", "land_vehicle.sdf")
+        simulation = ExecuteProcess(cmd=["gz", "sim", "-r", sim_world_file])
+    else:
+        print("Vehicle-Control-Sotfware directory not found in GZ_SIM_RESOURCE_PATH.")
+        simulation = ExecuteProcess(cmd=["gz", "sim"])
+```
+
 - To locate the library paths, the `VEHICLE_CONTROL_SOFTWARE` environment variable needs to be added to the system.
 - In older versions, these variables needed to be set manually. In the new version, the make command automatically handles everything that needs to be done.
 ```bash

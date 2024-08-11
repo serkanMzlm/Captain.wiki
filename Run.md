@@ -32,7 +32,7 @@ a   s   d
 
 2. Joystick control: Control is achieved using the left joystick.
 3. ESP8266 control: Joy data is sent to the computer's serial port via an interface prepared using [RemoteXY](https://remotexy.com/en/).
-    - To connect to the ESP8266 board, it is necessary to write the port to which the board is connected in the file_name variable in the params file. By default, it is /dev/ttyUSB0
+    - To connect to the ESP8266 board, it is necessary to write the port to which the board is connected in the `file_name` variable in the params file. By default, it is `/dev/ttyUSB0`
     
     - The RemoteXY application is downloaded to the phone, and to connect to the access point broadcasted by ESP8266, you connect to `joy` in the Wi-Fi section. The password is `135798642`.
     - Arduino Code [nodemcu_esp8266.ino](https://github.com/serkanMzlm/Vehicle-Control-Sotfware/blob/main/Tools/arduino/nodemcu_esp8266/nodemcu_esp8266.ino)

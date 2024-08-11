@@ -3,11 +3,7 @@ The contents of the src folder
 
 **1. [drivers:](https://github.com/serkanMzlm/Sensor-Drivers/tree/2b5228538e5d041b34f09c7f603990f4b1cd3ab6)** Libraries necessary for the operation of sensors are included. **(Not required in the simulation environment.)**
 
-**2. [include:](https://github.com/serkanMzlm/Vehicle-Control-Sotfware/tree/main/src/include)** Packages containing libraries that can be used across all packages are included. These packages cannot be executed with `ros2 run` they can only be added as libraries to other packages. During system setup, the packages in this directory are built first, and after being included in the system using the .install/setup.bash command, the other packages are built.
-```cmake
-find_package(geometric_operations REQUIRED) 
-```
-**3. [src:](https://github.com/serkanMzlm/Vehicle-Control-Sotfware/tree/main/src)**
+**2. [src:](https://github.com/serkanMzlm/Vehicle-Control-Sotfware/tree/main/src)**
 - **camera_calibration:** It allows for the calibration of the camera by taking images recorded by the camera.
 - **camera_streamer:** The camera allows for the recording and playback of the broadcasted video.
 - **commander:** The package that enables the vehicle to avoid obstacles around it operates by receiving and processing Lidar data broadcasted from the vehicle. The rules necessary for obstacle avoidance to function can be configured through the [config](https://github.com/serkanMzlm/Vehicle-Control-Sotfware/blob/main/src/modules/vehicle_control_software/config/params.yaml#L6) file.
@@ -19,6 +15,6 @@ find_package(geometric_operations REQUIRED)
 ![rviz2_filter_scan_1](https://github.com/user-attachments/assets/d5942f57-4d68-45df-a2f0-f94f1fb69db3)
 ![rviz2_filter_scan_2](https://github.com/user-attachments/assets/abc50f50-1410-4ed0-8b58-2a4b180fe700)
   
-**4. [arduino](https://github.com/serkanMzlm/Vehicle-Control-Sotfware/tree/main/Tools/arduino):** Contains the code for the ESP8266 NodeMCU with RemoteXY installed.
+**3. [arduino](https://github.com/serkanMzlm/Vehicle-Control-Sotfware/tree/main/Tools/arduino):** Contains the code for the ESP8266 NodeMCU with RemoteXY installed.
 
-**5. [simulation](https://github.com/serkanMzlm/Vehicle-Control-Sotfware/tree/main/Tools/simulation):** It is the package that contains the models and worlds in the simulation environment.
+**4. [simulation](https://github.com/serkanMzlm/Vehicle-Control-Sotfware/tree/main/Tools/simulation):** It is the package that contains the models and worlds in the simulation environment.

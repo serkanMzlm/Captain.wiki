@@ -46,7 +46,7 @@ make ros_build
 
 - If you do not want some of the packages listed in the [packages.txt](https://github.com/serkanMzlm/Vehicle-Control-Sotfware/blob/main/packages.txt) file to be built, either remove the name of the package you do not want or prefix the package name with *. This will cause the system to skip that package during the build process. For example, `*save_image`. You can add your custom packages here to ensure they are built.
 
-## remove
+## Remove
 ```
 # Ensures that only library files are deleted.
 make clean

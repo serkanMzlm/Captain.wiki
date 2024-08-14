@@ -9,7 +9,8 @@ The code is based on the specifications of the computer on which it was written.
     - It is used for communication between packages.
     - Tools like RViz are used to analyze the data.
     - It is used to add models to the Gazebo environment.
-- **Simulation Program:** [Gazebo Garden](https://gazebosim.org/docs/garden/install/)
+- **Simulation Program:** [Gazebo Garden](https://gazebosim.org/docs/garden/getstarted/) (Old Version)
+- **Simulation Program:** [Gazebo Harmonic](https://gazebosim.org/docs/harmonic/getstarted/)
     - It has been used for software testing
     - Different models and worlds have been added.
 

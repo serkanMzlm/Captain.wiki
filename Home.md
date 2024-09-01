@@ -2,11 +2,6 @@ This repository contains software written for ground vehicle control. The softwa
 
 https://github.com/user-attachments/assets/59023c52-a4bc-4c01-aa8e-c8ea53fad5f9
 
-https://github.com/user-attachments/assets/faeb308b-a4dc-45c5-9a39-1074bd1409c5
-
-
-
-
 ### System Requirements
 The code is based on the specifications of the computer on which it was written. With minor adjustments, it should work without issues on different versions as well. As an example, for those using ROS2 Foxy, the subscription functions need to be adjusted. In Foxy, subscription functions should be written as `function_type function_name(const data_type::SharedPtr msg)`. This requirement does not exist in Humble.
 - **OS:** [Ubuntu 22.04 (Jammy Jellyfish)](https://releases.ubuntu.com/jammy/)
